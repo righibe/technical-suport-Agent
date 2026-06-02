@@ -1,0 +1,26 @@
+[
+    {
+        "pergunta": "Como redefinir senha?",
+        "resposta": "Para redefinir sua senha, acesse o portal de TI, clique em 'Esqueci minha senha' e siga as instruções enviadas para o seu e-mail."
+    },
+    {
+        "pergunta": "Como conectar ao Wi-Fi?",
+        "resposta": "A rede corporativa é a 'Corp-Wifi'. Use seu login de rede e a mesma senha do computador para se conectar."
+    },
+    {
+        "pergunta": "Qual é o horário de funcionamento do suporte técnico?",
+        "resposta": "O suporte técnico opera em horário comercial, das 8h às 18h, de segunda a sexta-feira."
+    },
+    {
+        "pergunta": "Como solicitar a instalação de um novo software?",
+        "resposta": "Para solicitar a instalação de um novo software, abra um ticket no sistema de chamados e selecione a categoria 'Solicitação de Software'. Inclua o nome do software, versão e justificativa."
+    },
+    {
+        "pergunta": "Meu computador está muito lento, o que devo fazer?",
+        "resposta": "Reinicie o computador. Se o problema persistir, verifique se há atualizações pendentes no Windows Update ou execute uma verificação de vírus com o antivírus corporativo."
+    },
+    {
+        "pergunta": "Não consigo imprimir um documento. Alguma dica?",
+        "resposta": "Primeiro, verifique se a impressora está ligada e conectada ao computador ou à rede. Tente reimprimir o documento. Se ainda não funcionar, reinicie a impressora e o computador."
+    }
+]
