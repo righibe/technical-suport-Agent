@@ -1,0 +1,23 @@
+{
+    "101": {
+        "titulo": "Impressora do 2º andar não imprime",
+        "descricao": "A impressora mostra erro de papel atolado.",
+        "prioridade": "media",
+        "status": "aberto",
+        "criado_em": "01/06/2026 09:15"
+    },
+    "102": {
+        "titulo": "Sem acesso ao e-mail",
+        "descricao": "Usuário não consegue entrar no Outlook.",
+        "prioridade": "alta",
+        "status": "em andamento",
+        "criado_em": "01/06/2026 10:40"
+    },
+    "103": {
+        "titulo": "Instalar VS Code",
+        "descricao": "Solicitação de instalação do VS Code.",
+        "prioridade": "baixa",
+        "status": "fechado",
+        "criado_em": "28/05/2026 14:02"
+    }
+}
